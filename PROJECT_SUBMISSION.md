@@ -18,10 +18,10 @@
 
 ## 3. Technical details
 
-- **Hardware / components used:**
-- **Software / programming languages / frameworks used:**
-- **Sensors, boards, or modules used:**
-- **Communication protocols / connectivity (if any):**
+- **Hardware / components used:Arduino UNO, HC-SR04 Ultrasonic Sensor, DHT22 Temperature and Humidity Sensor, Servo Motor, L298N Motor Driver, Four DC Gear Motors, OLED Display, Breadboard, Jumper Wires and External Power Supply.**
+- **Software / programming languages / frameworks used: Arduino IDE, Embedded C/C++, Python, Pygame and PySerial.**
+- **Sensors, boards, or modules used:Arduino UNO, HC-SR04, DHT22, Servo Motor, L298N Motor Driver and I2C OLED Display.**
+- **Communication protocols / connectivity (if any): I2C communication between Arduino UNO and OLED display, GPIO-based sensor interfacing and USB Serial communication between Arduino UNO and the laptop.**
 
 ## 4. Implementation
 
@@ -93,5 +93,5 @@ Laptop with Arduino IDE and Python Pygame and PySerial libraries MP3 audio files
 **e declare that The Judgemental Platter is an original project developed by our team. All third-party libraries, tutorials, documentation and external resources used during the development of this project have been appropriately acknowledged.**
 
 
-- **Team leader name:**
-- **Date:**
+- **Team leader name:Sivanya S Chand**
+- **Date:29.11.2026**
