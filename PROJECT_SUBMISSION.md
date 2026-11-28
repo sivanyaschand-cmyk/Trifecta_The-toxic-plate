@@ -3,10 +3,10 @@
 ## 1. Team details
 
 - **Team name: Trifecta**
-- **Team leader:**
-- **Team members:**
-- **College / institution:**
-- **Contact email or phone (team leader):**
+- **Team leader:Sivanya S Chand**
+- **Team members:Mohammed Anshad, Parvathi Raj**
+- **College / institution: TKM College of Engineering**
+- **Contact email or phone (team leader):sivanyaschand@gmail.com**
 
 ## 2. Project overview
 
