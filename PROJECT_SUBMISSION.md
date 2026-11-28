@@ -90,7 +90,7 @@ Laptop with Arduino IDE and Python Pygame and PySerial libraries MP3 audio files
 
 ## 9. Declaration
 
-**e declare that The Judgemental Platter is an original project developed by our team. All third-party libraries, tutorials, documentation and external resources used during the development of this project have been appropriately acknowledged.**
+**We declare that The Judgemental Platter is an original project developed by our team. All third-party libraries, tutorials, documentation and external resources used during the development of this project have been appropriately acknowledged.**
 
 
 - **Team leader name:Sivanya S Chand**
