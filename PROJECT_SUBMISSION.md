@@ -2,7 +2,7 @@
 
 ## 1. Team details
 
-- **Team name:**
+- **Team name: Trifecta**
 - **Team leader:**
 - **Team members:**
 - **College / institution:**
